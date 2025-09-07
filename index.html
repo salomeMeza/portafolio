@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="scripts/style.css">
+    <link 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/686/686104.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <p>Mi Portafolio</p>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#acerca-de-mi">Acerca de Mi</a></li>
+                <li><a href="#habilidades">Mis Habilidades</a></li>
+                <li><a href="#proyectos">Mis Proyectos</a></li>
+                <li><a href="#contacto">Contactame</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome" id="inicio">
+            <h1>¡Hola! Soy Salome</h2>
+            <p>Estudiante de Grado 11 y aprendiz en el desarrollo web con enfoque en la contabilidad</p>
+            <a href="#contacto" class="button">¡Contactame!</a>
+        </section>
+
+        <section class="principal" id="acerca-de-mi">
+            <h2>Acerca de Mi</h2>
+
+            <div class="content-main">
+                <img src="resource/profile.jpeg" alt="" class="profile">
+                <p>Soy estudiante de grado 11 y actualmente curso un técnico en contabilidad. Me apasiona el 
+                    aprendizaje constante y estoy desarrollando un software para crear páginas web, lo que me 
+                    ha permitido combinar mis conocimientos en contabilidad con herramientas digitales.
+                    
+                    Mi objetivo es fortalecer mis habilidades tanto en el área contable como en el desarrollo 
+                    tecnológico, para proyectarme como una profesional capaz de aportar soluciones innovadoras 
+                    y útiles en distintos ámbitos.</p>
+            </div>
+        </section>
+
+        <section class="habilidades" id="habilidades">
+            <h2>Mis Habilidades</h2>
+            <div class="content-hab">
+
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p class="skill-level" data-level="80">80%</p>
+                    <div class="skill-bar">
+                        <div class="progress"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>HTML5</h3>
+                    <p class="skill-level" data-level="100">100%</p>
+                    <div class="skill-bar">
+                        <div class="progress"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>CSS3</h3>
+                    <p class="skill-level" data-level="75">75%</p>
+                    <div class="skill-bar">
+                        <div class="progress"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Web Developing</h3>
+                    <p class="skill-level" data-level="65">65%</p>
+                    <div class="skill-bar">
+                        <div class="progress"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proyectos" id="proyectos">
+            <h2>Mis Proyectos</h2>
+            <div class="card-container">
+                <div class="card-proyect">
+                    <img src="resource/page_1.png" alt="Proyecto 1">
+                    <div class="card-content">
+                        <h3>Sitio web corporativo</h3>
+                        <p>Una página para un emprendimiento de venta de productos naturales.</p>
+                        <a href="#" class="bubble-btn">Ver más</a>
+                    </div>
+                </div>
+
+                <div class="card-proyect">
+                    <img src="resource/page_2.png" alt="Proyecto 2">
+                    <div class="card-content">
+                        <h3>Aplicación web interactiva</h3>
+                        <p>Una app web para organizar tareas del colegio o metas personales.</p>
+                        <a href="#" class="bubble-btn">Ver más</a>
+                    </div>
+                </div>
+
+                <div class="card-proyect">
+                    <img src="resource/page_3.png" alt="Proyecto 1">
+                    <div class="card-content">
+                        <h3>Landing page creativa</h3>
+                        <p>Una página para promocionar un evento escolar como una feria o un concierto juvenil.</p>
+                        <a href="#" class="bubble-btn" onclick="showBubble()">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacto" id="contacto">
+            <h2>Contactame</h2>
+            <div class="content-contacto">
+                <div class="left-column">
+                    <div class="card-contact"><i class="fa-solid fa-location-dot"></i> Ubicación: <i>carrera 4A Norte 72-53 barrio guaduales</i></div>
+                    <div class="card-contact"><i class="fa-solid fa-phone"></i> Telefono: <i>+57 315 450 1537</i></div>
+                    <div class="card-contact"><i class="fa-solid fa-envelope"></i> Correo Electronico: <i>marthamarin25@hotmail.com</i></div>
+                </div>
+
+                <div class="right-column">
+                    <div class="message">
+                        <form id="contact-form">
+                            <label for="from_name">Tu Nombre:</label>
+                            <input type="text" id="from_name" name="from_name" required>
+
+                            <label for="email">Tu Correo:</label>
+                            <input type="email" id="email" name="email" required>
+
+                            <label for="name">Asunto:</label>
+                            <input type="text" id="name" name="name" required>
+
+                            <label for="message">Mensaje:</label>
+                            <textarea id="message" name="message" required></textarea>
+
+                            <button type="submit">Enviar</button>
+                        </form>
+                        <p id="status"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="links">
+            <a href="#" class="linkedin">LinkedIn</a>
+            <a href="#" class="twitter">Twitter</a>
+            <a href="https://wa.me/3154501537" class="whatsapp">WhatsApp</a>
+        </div>
+        <p class="derechos-autor">© 2025 Mi Portafolio. Todos los derechos reservados</p>
+    </footer>
+    <script src="https://cdn.emailjs.com/sdk/3.2/email.min.js"></script>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
